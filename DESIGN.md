@@ -1,7 +1,7 @@
 # Design
 
 Why the library is what it is. The stylesheets say what each rule is for in
-a sentence; the arguments are here, so that they are stated once. The README
+a sentence; the arguments are here, so that they are stated once. `docs/`
 says how to use it, and CHANGELOG.md when each of these arrived.
 
 ## The boundary is the cascade

@@ -25,7 +25,7 @@ Gem::Specification.new do |spec|
   # Files only: Dir returns the directories too, and a directory in the
   # manifest is an entry RubyGems warns about and nothing ever reads.
   spec.files = Dir[
-    "app/**/*", "config/**/*", "lib/**/*",
+    "app/**/*", "config/**/*", "docs/**/*", "lib/**/*",
     "CHANGELOG.md", "LICENSE", "README.md"
   ].select { |path| File.file?(path) }
   spec.require_paths = [ "lib" ]
