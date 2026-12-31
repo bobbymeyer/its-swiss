@@ -14,7 +14,10 @@ gem "json", "< 3"
 
 group :development, :test do
   gem "rubocop-rails-omakase", require: false
-  gem "capybara"
+  # From git until a release carries 0a1a87b: Chrome 158+ rejects the '*'
+  # origin 3.40.0 clears storage with, and every system test errors in reset!.
+  # Back to the gem once 3.41 is out.
+  gem "capybara", github: "teamcapybara/capybara", ref: "0a1a87bbcee0b1380e3aa547cabc062e35946fdb"
   gem "puma", ">= 5.0"
   gem "selenium-webdriver"
 end
